@@ -15,8 +15,7 @@ session_start();
 
 		<body> 
 			<p class="info"> Identifiez-vous </p>
-			<form id="formulaire" action="traitementTchat.php" method="post">
-    	// code pour la base de données
+			<form id="formulaire" action="traitement.php" method="post">
                <table id="champs">
 					<tr class="lignes"><td> <label for="pseudo"> Pseudo (25 caractères max) : </label></td> <td> <input type="text" name="pseudo" id="pseudo" value="<?php echo $_SESSION['pseudo']?>" maxlength="25" onClick="this.value=\'\'" required /> </td></tr> 
 					
@@ -26,4 +25,6 @@ session_start();
 					<tr class="lignes" id="bouton"><td colspan="2"> <input type="submit" value="Envoyer" /> </td></tr>
 				</table>
 			</form>';
+		</body>
+	</html>	
 '
